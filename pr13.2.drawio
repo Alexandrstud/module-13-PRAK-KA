@@ -1,0 +1,98 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.0.3 Chrome/140.0.7339.249 Electron/38.7.0 Safari/537.36" version="29.0.3">
+  <diagram name="Activity Diagram - Order Process" id="f8ndfqzi8CZiU7cGRuXI">
+    <mxGraphModel dx="2253" dy="841" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="hqxZ__qlHHzV7rtzbzfm-19" value="" style="ellipse;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="360" y="30" width="30" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="hqxZ__qlHHzV7rtzbzfm-20" value="Выбор товаров" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="300" y="100" width="150" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="hqxZ__qlHHzV7rtzbzfm-21" value="Оформление заказа" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="300" y="170" width="150" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="hqxZ__qlHHzV7rtzbzfm-22" value="Оплата заказа" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="300" y="240" width="150" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="hqxZ__qlHHzV7rtzbzfm-23" value="Оплата прошла?" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="315" y="320" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="hqxZ__qlHHzV7rtzbzfm-24" value="Подтверждение оплаты" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="550" y="320" width="170" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="hqxZ__qlHHzV7rtzbzfm-25" value="Обработка заказа&#xa;на складе" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="550" y="425" width="170" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="hqxZ__qlHHzV7rtzbzfm-26" value="Отправка заказа" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="545" y="535" width="170" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="hqxZ__qlHHzV7rtzbzfm-27" value="Заказ отправлен" style="shape=doubleEllipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="580" y="650" width="100" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="hqxZ__qlHHzV7rtzbzfm-28" value="Сообщение об ошибке&#xa;оплаты" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="80" y="320" width="170" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="hqxZ__qlHHzV7rtzbzfm-45" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="hqxZ__qlHHzV7rtzbzfm-29" target="hqxZ__qlHHzV7rtzbzfm-22">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="-70" y="455" />
+              <mxPoint x="-70" y="265" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hqxZ__qlHHzV7rtzbzfm-46" value="Повторить оллату" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="hqxZ__qlHHzV7rtzbzfm-45">
+          <mxGeometry x="0.3069" y="-3" relative="1" as="geometry">
+            <mxPoint x="-22" y="187" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hqxZ__qlHHzV7rtzbzfm-29" value="Повторить оплату&#xa;или отменить заказ?" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="95" y="420" width="140" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="hqxZ__qlHHzV7rtzbzfm-30" value="Отмена заказа" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="80" y="550" width="170" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="hqxZ__qlHHzV7rtzbzfm-31" value="Заказ отменён" style="shape=doubleEllipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="105" y="650" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="hqxZ__qlHHzV7rtzbzfm-32" style="endArrow=block;" edge="1" parent="1" source="hqxZ__qlHHzV7rtzbzfm-19" target="hqxZ__qlHHzV7rtzbzfm-20">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hqxZ__qlHHzV7rtzbzfm-33" style="endArrow=block;" edge="1" parent="1" source="hqxZ__qlHHzV7rtzbzfm-20" target="hqxZ__qlHHzV7rtzbzfm-21">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hqxZ__qlHHzV7rtzbzfm-34" style="endArrow=block;" edge="1" parent="1" source="hqxZ__qlHHzV7rtzbzfm-21" target="hqxZ__qlHHzV7rtzbzfm-22">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hqxZ__qlHHzV7rtzbzfm-35" style="endArrow=block;" edge="1" parent="1" source="hqxZ__qlHHzV7rtzbzfm-22" target="hqxZ__qlHHzV7rtzbzfm-23">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hqxZ__qlHHzV7rtzbzfm-36" value="Да" style="endArrow=block;" edge="1" parent="1" source="hqxZ__qlHHzV7rtzbzfm-23" target="hqxZ__qlHHzV7rtzbzfm-24">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hqxZ__qlHHzV7rtzbzfm-37" value="Нет" style="endArrow=block;" edge="1" parent="1" source="hqxZ__qlHHzV7rtzbzfm-23" target="hqxZ__qlHHzV7rtzbzfm-28">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hqxZ__qlHHzV7rtzbzfm-38" style="endArrow=block;" edge="1" parent="1" source="hqxZ__qlHHzV7rtzbzfm-24" target="hqxZ__qlHHzV7rtzbzfm-25">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hqxZ__qlHHzV7rtzbzfm-39" style="endArrow=block;" edge="1" parent="1" source="hqxZ__qlHHzV7rtzbzfm-25" target="hqxZ__qlHHzV7rtzbzfm-26">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hqxZ__qlHHzV7rtzbzfm-40" style="endArrow=block;" edge="1" parent="1" source="hqxZ__qlHHzV7rtzbzfm-26" target="hqxZ__qlHHzV7rtzbzfm-27">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hqxZ__qlHHzV7rtzbzfm-41" style="endArrow=block;" edge="1" parent="1" source="hqxZ__qlHHzV7rtzbzfm-28" target="hqxZ__qlHHzV7rtzbzfm-29">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hqxZ__qlHHzV7rtzbzfm-43" value="Отменить заказ" style="endArrow=block;" edge="1" parent="1" source="hqxZ__qlHHzV7rtzbzfm-29" target="hqxZ__qlHHzV7rtzbzfm-30">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hqxZ__qlHHzV7rtzbzfm-44" style="endArrow=block;" edge="1" parent="1" source="hqxZ__qlHHzV7rtzbzfm-30" target="hqxZ__qlHHzV7rtzbzfm-31">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
